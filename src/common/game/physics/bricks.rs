@@ -178,6 +178,11 @@ pub(crate) fn attach_brick_physics(
             PhysicsAttached,
         ));
     }
+
+    commands
+        .entity(entity)
+        .insert_if_new(CollidingEntities::default());
+
     true
 }
 
